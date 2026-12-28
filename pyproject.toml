@@ -1,7 +1,7 @@
 [project]
 name = "data-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "LangGraph data agent that routes questions to a SQL analyst or an ETL analyst"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
